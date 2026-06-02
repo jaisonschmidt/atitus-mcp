@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 600;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+section {
+  padding: 2rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
